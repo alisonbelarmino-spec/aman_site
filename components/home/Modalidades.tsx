@@ -19,7 +19,7 @@ export default function Modalidades() {
           <details key={m.nome} name="esportes">
             <summary>
               <Image
-                src={m.foto || m.arte || "/dragao.png"}
+                src={m.foto || m.arte || "/dragao-sem-borda.png"}
                 alt=""
                 fill
                 sizes="(max-width:700px) 90vw,(max-width:1023px) 45vw,400px"

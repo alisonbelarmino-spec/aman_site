@@ -30,7 +30,7 @@ export default function Hero() {
         </div>
         <div className="dragon">
           <Image
-            src="/dragao.png"
+            src="/dragao-sem-borda.png"
             width={500}
             height={500}
             alt="Dragão, mascote da Atlética Mata Norte"
