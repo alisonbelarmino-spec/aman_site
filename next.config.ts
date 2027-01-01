@@ -1,7 +1,5 @@
 import type { NextConfig } from "next";
-
-const nextConfig: NextConfig = {
-  /* config options here */
-};
-
-export default nextConfig;
+export default {
+  devIndicators: false,
+  images: { qualities: [75, 85] },
+} satisfies NextConfig;

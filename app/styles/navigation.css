@@ -1,0 +1,79 @@
+header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 50;
+  background: #06162d55;
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid #ffffff20;
+  color: white;
+  transition: background 0.3s;
+}
+header.small {
+  background: #06162df5;
+}
+.bar,
+.brand,
+.bar > nav,
+.btn,
+.actions,
+.tag,
+.rights,
+.panel nav,
+.foot,
+.pillar,
+summary {
+  display: flex;
+  align-items: center;
+}
+.bar,
+.rights,
+.foot {
+  justify-content: space-between;
+}
+.bar {
+  height: 88px;
+  transition: height 0.3s;
+}
+.small .bar {
+  height: 70px;
+}
+.brand {
+  gap: 10px;
+  font: italic 800 31px/0.95 var(--display);
+}
+.brand img {
+  width: 58px;
+  transition: width 0.3s;
+}
+.small .brand img {
+  width: 49px;
+}
+.brand small {
+  display: block;
+  font:
+    500 12px/1.4 var(--body),
+    sans-serif;
+  margin-top: 4px;
+  color: #dae4f5;
+}
+.bar > nav {
+  gap: clamp(20px, 2.8vw, 44px);
+  font-weight: 550;
+  font-size: 15px;
+}
+.bar > nav a {
+  position: relative;
+  padding: 14px 0;
+}
+.bar > nav a:after {
+  content: "";
+  position: absolute;
+  inset: auto 0 5px;
+  height: 3px;
+  background: var(--red);
+  transform: scaleX(0) skew(-20deg);
+  transition: transform 0.2s;
+}
+.bar > nav :is(a:hover, [aria-current]):after {
+  transform: scaleX(1) skew(-20deg);
+}

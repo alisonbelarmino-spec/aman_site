@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 252 210">
+  <defs>
+    <linearGradient id="marfim" x2=".65" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".64" stop-color="#c1e0ff"/>
+      <stop offset="1" stop-color="#739fd3"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#061e47" stroke-width="4" stroke-linejoin="round">
+    <g transform="rotate(32 185 106)">
+      <rect x="143" y="30" width="83" height="156" rx="12" fill="#617fae"/>
+      <rect x="142" y="24" width="80" height="156" rx="12" fill="url(#marfim)"/>
+      <path d="M149 102h66"/>
+      <g fill="#08285e" stroke="none">
+        <circle cx="161" cy="44" r="7"/><circle cx="202" cy="44" r="7"/>
+        <circle cx="182" cy="63" r="7"/>
+        <circle cx="161" cy="82" r="7"/><circle cx="202" cy="82" r="7"/>
+        <circle cx="161" cy="122" r="7"/><circle cx="202" cy="161" r="7"/>
+      </g>
+    </g>
+    <g transform="rotate(10 90 95)" fill="url(#marfim)">
+      <path d="M41 157C44 122 85 109 77 77L57 92 31 96 18 76 59 37 60 11 79 25Q147 23 148 156Z"/>
+      <path d="M79 25Q133 51 118 156H148Q147 23 79 25Z" fill="#476ea6"/>
+      <path d="M51 61 68 55 60 65Z" fill="#08285e"/>
+      <circle cx="33" cy="78" r="2.5"/>
+      <rect x="37" y="147" width="116" height="14" rx="6"/>
+      <path d="M46 161H144L159 184H30Z"/>
+      <rect x="24" y="181" width="141" height="15" rx="6"/>
+    </g>
+    <g stroke-width="3">
+      <path d="M117 152 145 122 191 124 212 154 195 191 154 201 120 183Z" fill="#e31b32"/>
+      <path d="M117 152 146 158 145 122 181 145 191 124 192 174 212 154 181 145 146 158 192 174 154 201 146 158 120 183M192 174L195 191" fill="#ff5861"/>
+      <path d="M146 158 181 145 192 174Z" fill="#ffb1a4"/>
+    </g>
+  </g>
+</svg>

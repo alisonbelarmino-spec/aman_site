@@ -1,0 +1,63 @@
+.hamb {
+  display: none;
+}
+dialog {
+  color: white;
+  background: var(--navy);
+}
+dialog::backdrop {
+  background: #020d21bb;
+}
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+header dialog {
+  margin: 0 0 0 auto;
+  width: min(88vw, 380px);
+  max-height: none;
+  height: 100dvh;
+  transform: translateX(100%);
+  transition:
+    transform 0.26s,
+    display 0.26s allow-discrete,
+    overlay 0.26s allow-discrete;
+}
+header dialog[open] {
+  transform: none;
+}
+@starting-style {
+  header dialog[open] {
+    transform: translateX(100%);
+  }
+}
+.panel {
+  padding: 20px 26px;
+  min-height: 100%;
+}
+.panel button,
+.hamb,
+.rights a,
+#galeria button {
+  padding: 12px;
+  min-height: 46px;
+  min-width: 46px;
+}
+.panel button {
+  display: block;
+  margin-left: auto;
+}
+.panel nav {
+  flex-direction: column;
+  align-items: stretch;
+  font-size: 21px;
+}
+.panel nav a {
+  padding: 13px;
+  border-bottom: 1px solid #ffffff22;
+}
+.panel [aria-current] {
+  border-color: var(--red);
+}
+.panel .btn {
+  margin-top: 20px;
+}

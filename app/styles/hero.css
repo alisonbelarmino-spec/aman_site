@@ -1,0 +1,146 @@
+.arena {
+  color: white;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      ellipse 41% 70% at 74% 51%,
+      #075fc6 0,
+      #003b8f99 46%,
+      transparent 85%
+    ),
+    linear-gradient(115deg, #041226, var(--navy) 42%, #062657 85%, #071936);
+}
+.arena:before,
+.arena:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+}
+.arena:before {
+  background:
+    linear-gradient(
+      119deg,
+      transparent 51%,
+      #4c97ff22 51.05%,
+      transparent 51.15% 55%,
+      #277cf516 55% 60%,
+      transparent 60% 77%,
+      #459aff22 77% 82%,
+      transparent 82% 84%,
+      #ff1829 84% 84.65%,
+      transparent 84.65% 85.2%,
+      #b61d2c 85.2% 88%,
+      transparent 88%
+    ),
+    repeating-linear-gradient(119deg, transparent 0 5px, #7ab8ff0c 5px 6px);
+  mask-image: linear-gradient(115deg, transparent 28%, black 85%);
+}
+.arena:after {
+  background: radial-gradient(#9accff60 1px, transparent 1.3px) 0 0/7px 7px;
+  mask-image:
+    radial-gradient(ellipse 22% 38% at 90% 41%, black, transparent),
+    radial-gradient(ellipse 18% 30% at 53% 74%, #0009, transparent);
+}
+.intro {
+  min-height: clamp(740px, 100svh, 990px);
+  display: grid;
+  grid-template-columns: 53% 47%;
+  align-items: center;
+  padding: 126px 0 84px;
+}
+.copy {
+  position: relative;
+  z-index: 1;
+  animation: enter 0.55s ease-out;
+}
+.tag {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.19em;
+  font-weight: 700;
+  gap: 10px;
+  color: var(--blue);
+}
+.tag:before {
+  content: "";
+  width: 7px;
+  height: 17px;
+  transform: skew(-24deg);
+  background: var(--red);
+  box-shadow:
+    10px 0 var(--red),
+    20px 0 var(--red);
+  margin: 0 21px 0 4px;
+}
+.arena .tag {
+  color: white;
+}
+.tag b {
+  color: #ff3845;
+}
+h1,
+h2 {
+  font: italic 800 clamp(60px, 8.7vw, 126px)/0.91 var(--display);
+  text-transform: uppercase;
+  letter-spacing: -0.023em;
+}
+h1 {
+  margin: 26px 0 25px -3px;
+  white-space: nowrap;
+}
+h1 span {
+  color: var(--red);
+}
+.motto {
+  font-size: clamp(22px, 2.1vw, 32px);
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+.lead {
+  color: #cfdaec;
+  font-size: clamp(16px, 1.28vw, 19px);
+  line-height: 1.62;
+  max-width: 490px;
+  margin-top: 10px;
+}
+.actions {
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 32px;
+}
+.dragon {
+  animation: float 7s ease-in-out infinite;
+}
+.dragon img {
+  width: 100%;
+  max-width: 550px;
+  margin: auto;
+  filter: drop-shadow(0 22px 20px #01091c80);
+  transition: transform 0.55s;
+}
+.dragon:hover img {
+  transform: scale(1.025) rotate(1deg);
+}
+.down {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  translate: -50%;
+  padding: 12px;
+  color: #ddeaff;
+}
+@keyframes float {
+  50% {
+    translate: 0 -9px;
+  }
+}
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}

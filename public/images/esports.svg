@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3 206 206">
+<defs><radialGradient id="light" cx="30%" cy="22%" r="85%"><stop stop-color="white"/><stop offset=".64" stop-color="#b7d8ff"/><stop offset="1" stop-color="#42669c"/></radialGradient>
+<clipPath id="clip"><circle cx="100" cy="100" r="98"/></clipPath></defs>
+<g stroke="#061e47" stroke-linejoin="round" stroke-width="3.5" fill="url(#light)" >
+<path d="M31 49Q43 28 74 45H128Q160 28 174 60Q216 194 170 165L139 133H61L28 165Q-16 185 31 49Z"/><path fill="#072556" d="M37 72h13V59h14v13h13v14H64v13H50V86H37Z"/><circle cx="81" cy="112" r="13" fill="#2155a2"/><circle cx="120" cy="112" r="13" fill="#2155a2"/><path stroke="#e31b23" stroke-width="11" stroke-linecap="round" d="M145 60h1M129 77h1M162 77h1M145 92h1"/></g></svg>

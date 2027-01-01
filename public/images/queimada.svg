@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220">
+  <defs>
+    <radialGradient id="borracha" cx=".32" cy=".23" r=".8">
+      <stop stop-color="#ff9372"/>
+      <stop offset=".35" stop-color="#f84437"/>
+      <stop offset=".8" stop-color="#bb142e"/>
+      <stop offset="1" stop-color="#650f32"/>
+    </radialGradient>
+    <pattern id="textura" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M3 0 6 3 3 6 0 3Z" fill="none" stroke="#630b29" opacity=".36"/>
+    </pattern>
+    <clipPath id="bola"><circle cx="127" cy="110" r="90"/></clipPath>
+  </defs>
+  <path fill="#eef5ff" d="M0 67 92 53 62 76zm10 31 65-9-30 18zm-4 37 50-12 20 18z"/>
+  <g clip-path="url(#bola)">
+    <circle cx="127" cy="110" r="90" fill="url(#borracha)"/>
+    <circle cx="127" cy="110" r="90" fill="url(#textura)"/>
+    <g fill="none" stroke-linecap="round">
+      <path d="M20 127Q112 185 223 62M47 41Q159 90 193 209M115 15Q69 95 129 206" stroke="#680f2a" stroke-width="4"/>
+      <path d="M20 130Q112 188 223 65M46 44Q156 92 190 210M118 15Q72 95 132 206" stroke="#ffb382" stroke-width="1.5" opacity=".65"/>
+      <path d="M54 76Q70 43 113 33" stroke="white" stroke-width="6" opacity=".3"/>
+    </g>
+  </g>
+  <circle cx="127" cy="110" r="90" stroke="#061e47" stroke-width="4" fill="none"/>
+</svg>

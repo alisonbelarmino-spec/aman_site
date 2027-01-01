@@ -1,0 +1,147 @@
+.block-section {
+  padding: clamp(60px, 7vw, 105px) 0;
+}
+.block-section:not(.arena) {
+  border-bottom: 1px solid #dfe6ef;
+}
+h2 {
+  font-size: clamp(37px, 4.3vw, 66px);
+  line-height: 1.02;
+  margin: 20px 0 28px;
+}
+em,
+.pillar svg {
+  color: var(--blue);
+}
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8%;
+  align-items: center;
+}
+.block-section:not(.arena) p:not(.tag) {
+  color: var(--muted);
+  line-height: 1.65;
+  font-size: 17px;
+}
+.pillar {
+  gap: 22px;
+  padding: 20px 0;
+  border-bottom: 1px solid #dde5ef;
+}
+.pillar svg {
+  flex: none;
+}
+h3,
+h4 {
+  font-weight: 700;
+  font-size: 21px;
+}
+#sobre .pillar p {
+  font-size: 15px;
+}
+#modalidades,
+#loja,
+#galeria {
+  background: var(--ice);
+}
+.sports,
+.grid-list,
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 32px;
+  align-items: start;
+}
+details,
+article {
+  background: white;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 8px 30px #06162d09;
+}
+summary {
+  gap: 15px;
+  list-style: none;
+  font-weight: 700;
+  font-size: 22px;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary svg {
+  color: #0055d4;
+}
+summary svg:last-child {
+  margin-left: auto;
+  transition: 0.25s;
+  width: 20px;
+}
+details[open] summary svg:last-child {
+  rotate: 45deg;
+}
+details p,
+article .btn,
+details .btn,
+#parceiros .btn {
+  margin-top: 15px;
+}
+.photo,
+.gallery button,
+.large {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+.photo {
+  aspect-ratio: 1.5;
+  margin: 16px 0;
+}
+.photo img,
+.gallery img {
+  object-fit: cover;
+  transition: transform 0.45s;
+}
+.photo:hover img,
+.gallery button:hover img {
+  transform: scale(1.05);
+}
+
+#eventos img,
+#loja img,
+#parceiros img,
+.large img {
+  object-fit: contain;
+}
+article a:not(.btn) {
+  color: var(--blue);
+  padding: 10px 12px 10px 0;
+  display: inline-block;
+}
+.gallery {
+  grid-auto-rows: clamp(160px, 18vw, 300px);
+  grid-auto-flow: dense;
+  align-items: stretch;
+}
+.gallery button:nth-child(5n + 1) {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+#galeria [aria-pressed="true"] {
+  background: var(--blue);
+  color: white;
+  border-radius: 8px;
+}
+.lightbox {
+  margin: auto;
+  width: 95vw;
+  text-align: center;
+}
+.lightbox button:first-child {
+  display: block;
+  margin-left: auto;
+}
+.large {
+  height: 68dvh;
+}
